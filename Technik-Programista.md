@@ -19,3 +19,6 @@ Absolwent  szkoły prowadzącej kształcenie w zawodzie technik  programista pow
    b)projektowania, programowania i testowania aplikacji desktopowych,
 
    c)projektowania, programowania i testowania aplikacji mobilnych.
+
+
+[Podstawa programowa](https://legislacja.rcl.gov.pl/docs//501/12321762/12591693/dokument395175.pdf)
